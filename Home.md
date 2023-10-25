@@ -1,4 +1,6 @@
-Welcome to the stalker-localization-toolbox wiki!
+# Welcome [(Українською тут)](https://github.com/HalavicH/stalker-localization-toolbox/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
+
+to the stalker-localization-toolbox wiki!
 
 Here with community efforts, we will write nice wiki pages
 
