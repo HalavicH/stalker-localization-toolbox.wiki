@@ -1,2 +1,2 @@
 Home:
-• [English](https://github.com/HalavicH/stalker-localization-toolbox/wiki) • [Українською](https://github.com/HalavicH/stalker-localization-toolbox/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
+• [English](https://github.com/HalavicH/stalker-localization-toolbox/wiki) • [Українською](https://github.com/HalavicH/stalker-localization-toolbox/wiki/1.-%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0)
